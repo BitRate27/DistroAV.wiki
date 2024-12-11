@@ -1,0 +1,1 @@
+DistroAV is maintained by volunteers [(Please consider making a donation)](https://opencollective.com/distroav)
