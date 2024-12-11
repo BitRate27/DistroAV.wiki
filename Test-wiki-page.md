@@ -2,11 +2,11 @@
 ### Goal
 Create a NDI stream from OBS which can be found and displayed by an NDI receiver on a network
 ### Requirements
-* 2 PCs
+* 2 PCs (PC1 and PC2)
 * 1GB Ethernet Connection between PCs
-* OBS installed on PC1 (source)
-* DistroAV installed on PC1
-* NDI Tools installed on PC2
+* [OBS installed](https://obsproject.com/) on PC1
+* [DistroAV installed](https://github.com/DistroAV/DistroAV/wiki/1.-Installation) on PC1 
+* [NDI Tools installed](https://ndi.video/tools/) on PC2
 ### Outcome expected
 View output of OBS running on PC1 in a NDI Viewer on PC2
 ### Steps
