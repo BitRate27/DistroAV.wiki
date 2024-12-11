@@ -26,8 +26,9 @@ View output of OBS running on PC1 in a NDI Viewer on PC2
 
 ### Result
 PC1
-<img width="700" alt="Screen Shot 2024-12-11 at 8 20 53 AM" src="https://github.com/user-attachments/assets/084c67d1-9e27-439a-96cf-2bd1d02d3230" />
+<img width="700" alt="PC1" src="https://github.com/user-attachments/assets/084c67d1-9e27-439a-96cf-2bd1d02d3230" />
+
 PC2
-<img width="700" alt="Screen Shot 2024-12-11 at 8 23 46 AM" src="https://github.com/user-attachments/assets/d5338586-c505-4f67-b428-38e7b323cec7" />
+<img width="700" alt="PC2" src="https://github.com/user-attachments/assets/d5338586-c505-4f67-b428-38e7b323cec7" />
 + link to donation page for the project
 
