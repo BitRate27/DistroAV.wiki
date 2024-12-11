@@ -30,5 +30,5 @@ View output of OBS running on PC1 in a NDI Viewer on PC2
 
 ### PC2
 <img width="700" alt="PC2" src="https://github.com/user-attachments/assets/d5338586-c505-4f67-b428-38e7b323cec7" />
-+ link to donation page for the project
 
+[(Please consider making a donation)](https://opencollective.com/distroav)
