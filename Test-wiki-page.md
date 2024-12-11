@@ -17,7 +17,7 @@ View output of OBS running on PC1 in a NDI Viewer on PC2
 3. In Settings, click on Main Output
 <img width="579" alt="Screen Shot 2024-12-11 at 7 55 17 AM" src="https://github.com/user-attachments/assets/33142187-1448-408a-879e-b271a02f77f5" />
 
-4. Select OK -> Main/Program is now sending NDI on the network
+4. Select OK -> _Main/Program is now sending NDI on the network_
 5. On PC2, open up the NDI Video Monitor (macOS) or NDI Studio Monitor (Windows)
 6. On the menu for NDI Video Monitor, select NDI
 7. Select PC1
